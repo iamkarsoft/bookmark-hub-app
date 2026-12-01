@@ -1,0 +1,10 @@
+node_modules
+out
+dist
+.DS_Store
+raycast/browse-bookmarks/node_modules
+raycast/browse-bookmarks/raycast-env.d.ts
+
+# Personal data never belongs in the repo (the app keeps it in ~/Library/Application Support/Bookmark Hub)
+bookmark-hub*.json
+bookmarks*.json
